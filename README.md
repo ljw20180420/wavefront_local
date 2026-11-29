@@ -99,12 +99,11 @@ $ examples/lbiwfa.sh
 
 # Citation
 
-In preparation.
+[BioRxiv](https://www.biorxiv.org/content/10.64898/2026.11.23.768503v1).
 
 # TODO
 
 ```
-- 先完成作图，整理格式，攥写文章
 - learn
   - C++ high performance: master the art of optimizing the functioning of your C++ code
   - uv
@@ -112,10 +111,6 @@ In preparation.
   - cmake
   - pybind11
   - vscode debug
-
-- mv long proof to supplementary information
-- add a diagram to illustrate the lwfa algorithm
-- check plos computational biology
 
 - skip calculation for $s<e,o+e,x$
 - optimize out intialization of fs
