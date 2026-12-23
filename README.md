@@ -104,14 +104,6 @@ $ examples/lbiwfa.sh
 # TODO
 
 ```
-- learn
-  - C++ high performance: master the art of optimizing the functioning of your C++ code
-  - uv
-  - sckkit-build-core
-  - cmake
-  - pybind11
-  - vscode debug
-
 - skip calculation for $s<e,o+e,x$
 - optimize out intialization of fs
 - SeqAn3 introduces highly optimized, native low-bit alphabets like seqan3::dna4 (which uses only 2 bits per base to represent A, C, G, T) and seqan3::dna5

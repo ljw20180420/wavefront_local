@@ -1,18 +1,17 @@
 #!/bin/bash
 
-# change to the dir of the script
-cd $( cd -- "$( dirname -- "${BASH_SOURCE[0]}" )" &> /dev/null && pwd )
+cd -- "$(dirname -- "${BASH_SOURCE[0]}")" | exit 1
 
 compile_lwfa() {
-    g++ -O3 -std=gnu++23 \
-        cpp/benchmark/benchmark_lwfa.cpp \
-        -o cpp/benchmark/benchmark_lwfa
+	g++ -O3 -std=gnu++23 \
+		cpp/benchmark/benchmark_lwfa.cpp \
+		-o cpp/benchmark/benchmark_lwfa
 }
 
 compile_lbiwfa() {
-    g++ -O3 -std=gnu++23 \
-        cpp/benchmark/benchmark_lbiwfa.cpp \
-        -o cpp/benchmark/benchmark_lbiwfa
+	g++ -O3 -std=gnu++23 \
+		cpp/benchmark/benchmark_lbiwfa.cpp \
+		-o cpp/benchmark/benchmark_lbiwfa
 }
 
 # compile_lwfa
